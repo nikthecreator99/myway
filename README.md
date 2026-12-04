@@ -11,4 +11,4 @@
 Данные хранятся только на телефоне (localStorage). Работает офлайн, ставится на главный экран.
 Резервная копия: вкладка «Данные».
 
-Запуск: открыть `index.html` или включить GitHub Pages (Settings → Pages → Deploy from branch → main / root).
+Иконка: дорога к солнцу. Запуск: открыть `index.html` или включить GitHub Pages (Settings → Pages → Deploy from branch → main / root).
